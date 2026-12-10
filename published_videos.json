@@ -2896,5 +2896,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Student_recording_essay_app_adve\u2026_22778c82.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1249206751619739",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aeu7M9xzikOPuJWHcg4-ef_CuV-23X3FoQ8j99K6ytkAvgyIvPUAm2KP0JgcRnIpuIHvZXMB3ROb9n4R5pAYvVGdonOsf6wT5B-PZBcDd0kzi5n-JqoUKV7WJZfZNs39ltupMAxdP101zdmK5nxmojTkOyAW8iorEiBNTQrK4PNGpKxktyOAr1k04eJY2ote5qNwdKYPHxwn_K8YHf8GaBLseE8LMMreRkJr5K9weZm0mmSSlm2twChAN0PzRHUwXloF3MK-hj9wbcjHv9mYnp0M4cr6VA32yBSICzadLQMDmTfRDzQ1mPwqFmotdypDSVT0nP09eb_lwqWG_o4YkrDudqn_cGVNtIzzB5vJ6wQB_RdQxIUMLYlUd0uYzE0LSzXRLi3l7z4VC3r01grpuBOwaVJdI7fvjCMbkivM8L1keVomJMyI2sE9BUvfLX0eEIGuowqUqb4QaRjXegdJFKPH9nHsF2YaX_gzBEl2MlZ55KB4XhUTqL2nqRLt_iLhGIN7ZkHBm3pxPfV6GZoU5R9CK3iK-6_rlqKjBlAw1HOkMZRDStCByRIsG1pc-dhygtK8e_r8ZHe2ST6Jfw0UxYTFcr3gR9ldSTvS0Okh3uF7jebkHvYtmvrxgDj0kd8JrHceWuKuMjrClT1e6XB_GP39yqoVknx8PoFPvF47-1wU6Ah1AspptHk\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"A3In66XBcYl2LTbuNYAr4NG\"}}",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1249206751619739",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
