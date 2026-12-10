@@ -2940,5 +2940,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Woman_recording_notes_with_app_4caed980.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1249206751619739",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeumWQ7-LflCP6DbZD2fPXXLk1TxcqxIIZhwgMCYStYLCGYMHdNNAMXzibQagZVypdoI44YR1QjYwk3LPSEheMX9beQLwBhgWSYQiMluxHFz8XHimQeTp41ozNuvK-_OUK_UZrFV_dBrbCOQWq5YOYLcxBfJtFuCL4YCnRLJ2K68j7p7oNIdhQMd5zMlXD__mGPsovsqc2GpnwT6fMw1BZDzGRQog8VWHSDj935M48bGKWs3_tlCuXEQEMAdCORiYKyPCIvyqdh8JCN9Q5klfahhH9k9ssw0u31-GYxvFyj9Ejqdu8PqzMfDzgpax-plmzPmoK4-YIw94e8lWMBbwARx1loQLNaIRS-Yz9xtIKUif2P6zs9IYTzMNhH-NdYGZxHLCRwNACw365rHcelqZR45N7lUbTlL5Qv5-hNgBTuGLY7EWaj35uwVFPM6_wfV1mfuzuOd2jkTLcQqPIRejseXTVphJC17YilD0XT0Vf3KnITVBIP6e32exBNjJ9gn8HFTYCfURTdhmKQ6jetY23dIsS_iazczeLCFVwX9DNkpBI2OmuSDhC-3FgnGImjVugwn6IKUy01fSobjUdMXUGt9wJyHvxDoaubQBAfA1lN4lPOX88RTVm20lbL__Yn7Wyf6S59VdvgMr16wZgsdQdrWRbrX38Q96yeEI9FClcE2r7BA65X1uS4\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"A7IkAJu1kicMxLGKiflZ6hX\"}}",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1249206751619739",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
