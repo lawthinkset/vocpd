@@ -3292,5 +3292,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Woman_recording_video_with_app_2734e25e.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1249206751619739",
+        "error": "{\"error\":{\"message\":\"You're temporarily blocked from using this feature because you shared something that isn't allowed on Facebook. Learn More.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevXNv2289UjS-BOnVzNk8QKYCSrIiiEAl_i6-e99tN3o2RISlLDc2f8Wf1xWxYCyA_rd3gm-Vg2VsRZinZS5myu_IZEDydJ7mOMFYFmRM1ldJHRTMbIxYq_ml5B7OqJdurFtqnFa8cdGzPIu4r-Cz_lIdikn4QT0ygfXsQYlTX2pAI7EkOvO9XnFtiWycsW8UILN8qKY178kZpTD3yLD11aSdKT0tnl3OaEV9kbTd-bN5_VP0wzPp56HmhHTmouuPMG_J02AWfP5u86aMmFz-FZqVymKWeq8tHfsgPjapaHX62csCG77j-xaKWKOk9OJDPjlq9yGaAJsx2HgXBiQ8VvlC9aIZwqYhFUXVxapSD5x77h_-CkRWHZ8xUalDSQR7P_LdAzOqX8LljWIoUr-wRten5vTqJBNgWavOg6c3HsW62kkpNdrGnHcdiiFgwET5_LduOkTdkAEFJMLItUQzMBc_AWAofKmciZeUobW-HFofvEuSdO-4ruihpf6-QPFv99nllTuGBdTgA2jTzVDsZFozB3m4tmEP7KM1NopWJ11UNPU6kYkm4FLNx2WRGMo_c3vFkv1iGkHCod9OssuDSGvKZ5P3cOJdLhn18fsrVBYT88rb-AIUFoZw3N7XLsAZYQUuxZnEPD4NGuWpVrGXjq4GT8igg9ihBetsu6-AmRDMCl9ystz4tzjb03O5JpWqpLsxEyVY_fyKtbLdgkpfVHn8pYaA0hRUCGiZpfs83OEHcYCI5yCX4scDsX53Fx5Nu1vNFuFtQhppEu4t7Ky87VADpuybwclrqijmGaOAlmxAI4478ExlWKrN3-QDXDKj5LWf2a8tGUunhfaEquXraQGyp9NTA565DMdCJdIVRv0kZtZRfqy7lPsrX0onZC02l5KA1yS90ZonXE6xaZ-48f7jHSMVyYJC9KzMTkCffTO4MT__4aFoSuWUD_r-kKdqCnQpEni-maVSKKjreo-upA6dMA\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404132,\"error_user_msg\":\"\",\"fbtrace_id\":\"A_3ot2yrKRiZxMRaZCVuLAg\"}}",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1249206751619739",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
