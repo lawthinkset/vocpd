@@ -3314,5 +3314,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Student_recording_essay_app_adve\u2026_22778c82.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1249206751619739",
+        "error": "{\"error\":{\"message\":\"You're temporarily blocked from using this feature because you shared something that isn't allowed on Facebook. Learn More.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetPTXOkN8BHWud2R7rYPcLiPixHIoIa_xq2chQaQHgpe1dqoYYqOjRdJIr44IzB4pg-Tp_5grJTD-QDiWQYq8RWMAD_Y4ckTIAYdlqzvzgbx3LHiK3WH3jO6-iquj5G1gGx5Skt_G9FriWAlnu-Fjy-fLdgO-CCLSS6MyG1KFTvPYs35qwE8G6IDR3ld1cypQ-Wpq7dvcVGFANNxZowb0eWRPnK3d7NYQxfyHkt9ZXlFW9nsOIagb2touRkbAATy2I5QPapqdRn0XFrU9Sl4PCk2xzPPsKzvXHhW0JKotFg2c68Gi7EYcIsMyoR4Rh47oKqLOUU8H17fBi6HMHCt6YbBFlyVd8ZPCLQOkj8nirbEDtLtI5aUH0PeEys4WsuwT7zbvyt-4xZmJ4gRIslH_J1eeh0zbic6rgYhyNRsu6sSsP7k0vmGzx851UW8iQf1-ych-KL3Q_IVrk63vhEVt1aBlnCdCd-W1gwRf_7pRcm2V_uCVAlJgbshz2AXClAbEFfvYMhm4U67IAcZiy9GTkZUuyaOXUyXAvLD_-2ztP1S8KtbWlY7jeD7jOgONGBPLbn8AZLXFp8qspPFfDe-Q7SFzKpEAfFtY2RcU_wMHG8EnWJQrbV8ER6gmP3kBDv79irbLsozyrrLCWfa4eA7KKtUIhp5mj1B6KHobDNOjg01kqo9w1wE0_ftJMM-CA7wfEbP5Qze4EtjvTJztY7zxI0s7I4Kep_10meZHGdgqLZY3gIbIULrR9Lm0AdDLUz_t2RV5e7_kchIJx3vLL42z2tfcR8sgoXwl5thuS2cUIFtNI9P0xv2e9CC4xAif8YMpiAoiCgu4tVcHMcHPt2EJST1dIwC4kBiyzdx9pd89prxsHyJ261bAEO51PGmKJtmugqhYacYpGGciG_I-ubcAkxwwafn-l69A-uo_t-WBp3rtbsr6tFTksuY7yM_6HEuamWeNFypcDmDcWerWcnT68JEXG4\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404132,\"error_user_msg\":\"\",\"fbtrace_id\":\"AtLZLiwh5kvT69GNwJt_jAk\"}}",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1249206751619739",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
