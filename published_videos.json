@@ -3600,5 +3600,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Man_demonstrating_VoicePad_AI_app_13bb7657.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1249206751619739",
+        "error": "{\"error\":{\"message\":\"You're temporarily blocked from using this feature because you shared something that isn't allowed on Facebook. Learn More.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevcgBUtEF3jSXuvOBWGjNAkc5K4FSpDsEo1zMU4L4vKWjRYKX2IETHKrE7O9gJiuUIBv09qmGTRjGVTzrJrfXiR_70FnQZiSOgH37u0SoPcOErzN2UMJNqoBbPxquEzSZD0z0zyTFX8n1-8WC-C05uUloy6jP1CVpSuRL4c99XUzPYH7QluS7U3gzRxGE97DhLdmb7_-gSVdk6hUpkxWwQQ5cfU285xZwXT7pQC_3RynUDCNHdn_RXpMqX4IH-kex-vO0_fqUrZTnEB_LAT_FMRy-c7S02QyVAEHZdrMkqnXDnosRN3xjvOAt8K9OOEjxx2S2cmKoPaCORYf3IEGVupCCj7bEvp02HOju2EqaNWfavwTMKmQss5HGh9mr4iqIWXgAcd5WB_Eqa1uwao6KYSnrys-dzqKXANYp7_yhIXTlMXt5tjNpoRpPm57IhGeiSGSEQLpvsoO3PUrljhpzDC7AydsP578pwE-vK1TB0dJVTso4j7JW_YF3xRgkWgyCM0-2duJYqjXmJhb5brfP4ur-9Wau81QzDMKRhLdQQ7CagiGZWK_ySLfyapck9AhGdq4ThvCX28eeI8vK9D2w1RQi-JM8mN0-Y6xl9Df4Jy1Z1SvpT0Wyg7-eCXHKBH8shNCLUUB_4BBHMRTlGcOxKZnlM0UbLEZuPLuMH1hF8cFjoM2j2lgJgtyI5sD0I8wPkkS_kUKpzkDiHy72A8815zOyWN6Ce7vRtkJQ0-pUqANli_H0UKUdSBQIS-HcKD1kFSSRfXr3E0_GUDNs7ftq82pd_hZzt2jZNg_CxelIJ389rPoY0hTtqDUD9IsCi06A2EqFIJbwxVvp72eVH9pq-SWA5BZ1P5VlS6IHjxWdFn1mt7CMfiXAkiYWjnL3OkcDPUEFn2FU0kQB6npFVACSY_0fu_ZzaHjygIh1KP0Dd1rCKOTTruk_fKfi3-x3KW1_Z3Nwp4XCR7rjIzeoptFpSAmUJl\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404132,\"error_user_msg\":\"\",\"fbtrace_id\":\"AvQGXpP2ehYsde0mfU7Fp7k\"}}",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1249206751619739",
+        "page_name": "VoicePad AI"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
